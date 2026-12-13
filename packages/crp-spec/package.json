@@ -1,0 +1,62 @@
+{
+  "name": "@crp-protocol/spec",
+  "version": "0.1.0",
+  "description": "CRP-1 Commitment Receipt Protocol core: change-order and receipt schemas, RFC 8785 canonicalization, SHA-256, Ed25519 signing and fully offline verification. Reference implementation behind CommitRail.",
+  "license": "Apache-2.0",
+  "author": "Zelfinberg Studios",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zelfinberg-cloud/commitrail.git",
+    "directory": "packages/crp-spec"
+  },
+  "homepage": "https://github.com/zelfinberg-cloud/commitrail/tree/main/packages/crp-spec#readme",
+  "bugs": {
+    "url": "https://github.com/zelfinberg-cloud/commitrail/issues"
+  },
+  "keywords": [
+    "change-order",
+    "scope-change",
+    "receipt",
+    "ed25519",
+    "rfc8785",
+    "jcs",
+    "signature",
+    "agency",
+    "freelance",
+    "crp-1",
+    "commitrail"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./schemas/*": "./schemas/*"
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "test-vectors"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@noble/ed25519": "3.3.0",
+    "@noble/hashes": "2.5.0",
+    "canonicalize": "5.1.0"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

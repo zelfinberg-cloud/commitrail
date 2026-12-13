@@ -1,0 +1,73 @@
+{
+  "crp": "1.0",
+  "type": "crp.change_order.v1",
+  "id": "71cbe242-9346-8ea0-aa1c-1d3995aed5d0",
+  "number": "CO-0003",
+  "sequence": 3,
+  "engagement": {
+    "id": "7ebfc240-1f64-81cb-8989-62385818404c",
+    "title": "Atlas Coffee Co. — Shopify Plus rebuild",
+    "baseline_reference": "SOW-2026-014",
+    "baseline_sha256": null,
+    "baseline_total_minor": 1200000
+  },
+  "parent_sha256": "f9ed5b398f17eb4e2b5094a54068ac8c38224472f55582f8caa3fb34498419a8",
+  "originator": {
+    "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio",
+    "key_id": "ed25519:4a51420ef3b493a3",
+    "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+  },
+  "counterparty": {
+    "name": "Maya Chen",
+    "organization": "Atlas Coffee Co.",
+    "email": "maya.chen@atlascoffee.example"
+  },
+  "title": "Subscription checkout & digital gift cards",
+  "summary": "Replace the static gift-card page with real digital gift cards and add a recurring coffee subscription at checkout.",
+  "currency": "USD",
+  "line_items": [
+    {
+      "id": "5848e45a-5e2f-8faa-8e3d-15013328a4f5",
+      "kind": "add",
+      "description": "Recurring subscription checkout",
+      "quantity": 18,
+      "unit_amount_minor": 7500,
+      "amount_minor": 135000
+    },
+    {
+      "id": "5ac46e19-c0b4-82d3-9dd6-dca5f17796f5",
+      "kind": "add",
+      "description": "Digital gift cards",
+      "quantity": 6,
+      "unit_amount_minor": 7500,
+      "amount_minor": 45000
+    },
+    {
+      "id": "944ce397-eeab-8b90-9ecf-007e7c24559f",
+      "kind": "remove",
+      "description": "Static gift-card landing page",
+      "quantity": 1,
+      "unit_amount_minor": 55000,
+      "amount_minor": -55000
+    }
+  ],
+  "pricing": {
+    "previous_total_minor": 1280000,
+    "delta_minor": 125000,
+    "new_total_minor": 1405000
+  },
+  "timeline": {
+    "previous_due_date": "2027-01-25",
+    "delta_days": 4,
+    "new_due_date": "2027-01-29"
+  },
+  "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+  "issued_at": "2026-12-11T10:30:00Z",
+  "expires_at": "2027-06-30T23:59:59Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "f3GI7t0mgy0cwelxKVk8zznkjOY5K6bpBnDPDKJGwhzDljwQQfHWmG2wPyeH0DMkgxLWplgwBtw-ULQrE3IBDw"
+  }
+}

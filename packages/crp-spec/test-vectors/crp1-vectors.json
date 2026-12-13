@@ -1,0 +1,27 @@
+{
+  "description": "CRP-1 conformance vectors. Keys are the public demo keys in examples/agency-demo/keys.",
+  "originator_public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI",
+  "originator_key_id": "ed25519:4a51420ef3b493a3",
+  "witness_public_key": "UExGO0pv-BIye3fUyPbglVq5RBdxiGtIAdl0N-dWu7w",
+  "witness_key_id": "ed25519:2615ad410a28a657",
+  "vectors": [
+    {
+      "kind": "change_order",
+      "file": "examples/agency-demo/change-orders/CO-0003.crp.json",
+      "domain_separator": "CRP-1/change_order/v1",
+      "signing_input_sha256": "399de4855aeacb1bd8610fa8cd6c630bc56fbd05fbba69d6d6b91c24e66e2e8b",
+      "unsigned_jcs_sha256": "954b1dff9ef03d4852246efb12ce10fe0fd9e81617ea86782d9171f71c6e12b8",
+      "document_sha256": "c0ff9d30ce6a797a76611e6a24100558df5b25964d0c71e9d4782e9ead28861c",
+      "signature": "f3GI7t0mgy0cwelxKVk8zznkjOY5K6bpBnDPDKJGwhzDljwQQfHWmG2wPyeH0DMkgxLWplgwBtw-ULQrE3IBDw"
+    },
+    {
+      "kind": "receipt",
+      "file": "examples/agency-demo/receipts/CR-000184.crp.json",
+      "domain_separator": "CRP-1/receipt/v1",
+      "signing_input_sha256": "34b5256bf5f745619244d005e83683b6a4e7f6c84e6b7a2e09b1b724d883ff2b",
+      "unsigned_jcs_sha256": "605bee2097b49ead51f089674587adfb14d40683b866df3053304563cf0ca2e8",
+      "document_sha256": "80ed6926ae6babe5f9d7e13e2a3e3ce96648f79cd91bf0df98a9059e4ee32aee",
+      "signature": "H77mmc6oGhUxRcEXARHLW4EkSeLsmtUhbwv_r55wxBG1igGYWV9DxV_rG9wPZR2VIA4UpsU2dtFM9BQAukdIAA"
+    }
+  ]
+}

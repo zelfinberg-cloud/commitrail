@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zelfinberg-cloud/commitrail/schemas/crp.receipt.v1.schema.json",
+  "title": "CRP-1 commitment receipt",
+  "description": "A counterparty decision (approve/decline) on an embedded signed change order, countersigned by a witness. Signed bytes: 'CRP-1/receipt/v1\\n' + JCS(document without signature).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "crp",
+    "type",
+    "id",
+    "number",
+    "change_order",
+    "change_order_sha256",
+    "decision",
+    "evidence",
+    "witness",
+    "issued_at",
+    "signature"
+  ],
+  "properties": {
+    "crp": {
+      "const": "1.0"
+    },
+    "type": {
+      "const": "crp.receipt.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "number": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "change_order": {
+      "$ref": "crp.change_order.v1.schema.json"
+    },
+    "change_order_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "decided_at",
+        "method",
+        "signer",
+        "typed_name",
+        "consent",
+        "reason"
+      ],
+      "properties": {
+        "outcome": {
+          "enum": [
+            "approved",
+            "declined"
+          ]
+        },
+        "decided_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$"
+        },
+        "method": {
+          "enum": [
+            "share_link",
+            "offline",
+            "in_person"
+          ]
+        },
+        "signer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "email",
+            "title"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 120
+            },
+            "email": {
+              "type": "string",
+              "maxLength": 254
+            },
+            "title": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 0,
+                  "maxLength": 120
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        },
+        "typed_name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "consent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "sha256"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 4000
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "reason": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "link_id",
+        "user_agent_sha256"
+      ],
+      "properties": {
+        "link_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "user_agent_sha256": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "witness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "key_id",
+        "public_key"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "key_id": {
+          "type": "string",
+          "pattern": "^ed25519:[0-9a-f]{16}$"
+        },
+        "public_key": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{43}$"
+        }
+      }
+    },
+    "issued_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$"
+    },
+    "signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "encoding",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "Ed25519"
+        },
+        "encoding": {
+          "const": "base64url"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{86}$"
+        }
+      }
+    }
+  }
+}

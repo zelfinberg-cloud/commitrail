@@ -1,0 +1,50 @@
+{
+  "name": "@crp-protocol/cli",
+  "version": "0.1.0",
+  "description": "crp: offline CLI for the CRP-1 Commitment Receipt Protocol. Create, sign, inspect and verify change orders and client approval receipts (Ed25519, RFC 8785). Works with CommitRail.",
+  "license": "Apache-2.0",
+  "author": "Zelfinberg Studios",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zelfinberg-cloud/commitrail.git",
+    "directory": "packages/crp-cli"
+  },
+  "homepage": "https://github.com/zelfinberg-cloud/commitrail/tree/main/packages/crp-cli#readme",
+  "bugs": {
+    "url": "https://github.com/zelfinberg-cloud/commitrail/issues"
+  },
+  "keywords": [
+    "change-order",
+    "scope-change",
+    "receipt",
+    "ed25519",
+    "rfc8785",
+    "cli",
+    "verify",
+    "agency",
+    "freelance",
+    "crp-1",
+    "commitrail"
+  ],
+  "type": "module",
+  "bin": {
+    "crp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/chmod.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@crp-protocol/spec": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

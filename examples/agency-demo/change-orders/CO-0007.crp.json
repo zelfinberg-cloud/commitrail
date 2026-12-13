@@ -1,0 +1,57 @@
+{
+  "crp": "1.0",
+  "type": "crp.change_order.v1",
+  "id": "e7532cdd-ab78-8b84-86cc-3858669763b3",
+  "number": "CO-0007",
+  "sequence": 2,
+  "engagement": {
+    "id": "65d460aa-ed58-8b43-ac2a-cb438c0248f4",
+    "title": "Koala Health — patient app MVP",
+    "baseline_reference": "MSA-77 / SOW-3",
+    "baseline_sha256": null,
+    "baseline_total_minor": 6400000
+  },
+  "parent_sha256": "bb1cdf8b0e230fe2766671da6800b39dd0829f542dc7dab53ab703616db5be89",
+  "originator": {
+    "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio",
+    "key_id": "ed25519:4a51420ef3b493a3",
+    "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+  },
+  "counterparty": {
+    "name": "Sophie Nguyen",
+    "organization": "Koala Health Pty Ltd",
+    "email": "sophie.nguyen@koalahealth.example"
+  },
+  "title": "Clinician audit trail",
+  "summary": "Immutable audit trail of clinician record access to support the Privacy Act review.",
+  "currency": "AUD",
+  "line_items": [
+    {
+      "id": "863dcae4-d218-8b8f-8340-1679036fac66",
+      "kind": "add",
+      "description": "Audit trail service & admin views",
+      "quantity": 36,
+      "unit_amount_minor": 15000,
+      "amount_minor": 540000
+    }
+  ],
+  "pricing": {
+    "previous_total_minor": 6080000,
+    "delta_minor": 540000,
+    "new_total_minor": 6620000
+  },
+  "timeline": {
+    "previous_due_date": "2027-03-26",
+    "delta_days": 8,
+    "new_due_date": "2027-04-03"
+  },
+  "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+  "issued_at": "2026-12-12T00:30:00Z",
+  "expires_at": "2027-06-30T23:59:59Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "dF1pEZsHHIxVCxtWnTAhF8M9ca0lFswcxrupIx3ui1nRZdMqBUuQO55trpNMelHDvNOV55zWVBQuid9iePGGCQ"
+  }
+}

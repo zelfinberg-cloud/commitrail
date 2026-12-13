@@ -1,0 +1,95 @@
+{
+  "crp": "1.0",
+  "type": "crp.receipt.v1",
+  "id": "d6d237f7-307c-83d8-beb0-427d74f2fd32",
+  "number": "CR-000186",
+  "change_order": {
+    "crp": "1.0",
+    "type": "crp.change_order.v1",
+    "id": "a955b03e-8361-861c-86cf-508c5406e5a2",
+    "number": "CO-0004",
+    "sequence": 1,
+    "engagement": {
+      "id": "a639a88b-9faf-879b-b53c-1ff769e45994",
+      "title": "Harbor & Pine — brand system refresh",
+      "baseline_reference": "PROP-0931",
+      "baseline_sha256": null,
+      "baseline_total_minor": 1850000
+    },
+    "parent_sha256": null,
+    "originator": {
+      "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+      "name": "Northbeam Studio",
+      "key_id": "ed25519:4a51420ef3b493a3",
+      "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+    },
+    "counterparty": {
+      "name": "Oliver Hughes",
+      "organization": "Harbor & Pine Ltd",
+      "email": "oliver@harborandpine.example"
+    },
+    "title": "Packaging system extension",
+    "summary": "Extend the identity to three new retail packaging formats.",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "id": "0e247ca4-7bc5-8c5e-8a8e-d8c91b8cd837",
+        "kind": "add",
+        "description": "Packaging templates (3 formats)",
+        "quantity": 3,
+        "unit_amount_minor": 75000,
+        "amount_minor": 225000
+      }
+    ],
+    "pricing": {
+      "previous_total_minor": 1850000,
+      "delta_minor": 225000,
+      "new_total_minor": 2075000
+    },
+    "timeline": {
+      "previous_due_date": "2027-02-12",
+      "delta_days": 5,
+      "new_due_date": "2027-02-17"
+    },
+    "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+    "issued_at": "2026-12-02T11:00:00Z",
+    "expires_at": "2027-06-30T23:59:59Z",
+    "signature": {
+      "algorithm": "Ed25519",
+      "encoding": "base64url",
+      "value": "3dP0alhEGAV65DPReQ65ZOX3eo9RFhrgcH2vuAx55oT4IaQb35zopsQAYjgt8vxOkOqfQsY53uPUljAF4T3LDQ"
+    }
+  },
+  "change_order_sha256": "ec9dfef75dae49d5c820cbd82e1b1767339ef54840e5e32fb7e8201a62e25955",
+  "decision": {
+    "outcome": "approved",
+    "decided_at": "2026-12-02T15:05:09Z",
+    "method": "share_link",
+    "signer": {
+      "name": "Oliver Hughes",
+      "email": "oliver@harborandpine.example",
+      "title": null
+    },
+    "typed_name": "Oliver Hughes",
+    "consent": {
+      "text": "I, Oliver Hughes, approve change order CO-0004 (\"Packaging system extension\") from Northbeam Studio for the engagement \"Harbor & Pine — brand system refresh\". This changes the price by +£2,250.00 to a new total of £20,750.00 and the schedule by +5 days. I am authorised to approve this change, and I agree that this decision is recorded as a signed CommitRail receipt.",
+      "sha256": "3c24762aaa6aebf38bd09413219e2471e331d80423bf8bfbda32edf625729e66"
+    },
+    "reason": null
+  },
+  "evidence": {
+    "link_id": "523d05df-85a7-8b50-b1b5-24417fdec093",
+    "user_agent_sha256": "1aaee33e595625ed9f3e13385d9782d824f53b4f1aa9a287b0d309f29a9f84e6"
+  },
+  "witness": {
+    "name": "CommitRail Demo Witness",
+    "key_id": "ed25519:2615ad410a28a657",
+    "public_key": "UExGO0pv-BIye3fUyPbglVq5RBdxiGtIAdl0N-dWu7w"
+  },
+  "issued_at": "2026-12-02T15:05:09Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "76hZgPQqjG83K1LKJBEt3J7X348pEfFm0v1VAL5y9PpWT_mb-eoZPoX6m_GWmE14kUyhajBZSFkeUlfEKXRrCw"
+  }
+}

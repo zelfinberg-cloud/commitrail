@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+apps/web/.data/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.local
+*.key
+!examples/agency-demo/keys/*.demo.key
+.DS_Store
+*.mp4
+*.webm
+
+# artifacts: commit only README screenshots
+artifacts/*
+!artifacts/*.png
+
+test-results
+playwright-report
+*.tsbuildinfo
+next-env.d.ts

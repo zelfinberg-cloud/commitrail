@@ -1,0 +1,45 @@
+{
+  "id": "e1ca105c-6043-81d9-b62e-6bb73d54a006",
+  "number": "CO-0101",
+  "sequence": 1,
+  "engagement": {
+    "id": "48d52a28-9612-84ab-8ce4-6b8d48248ab8",
+    "title": "Example engagement — website build",
+    "baseline_reference": "SOW-0001",
+    "baseline_sha256": null,
+    "baseline_total_minor": 1000000
+  },
+  "parent_sha256": null,
+  "originator": {
+    "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio"
+  },
+  "counterparty": {
+    "name": "Alex Rivera",
+    "organization": "Example Client LLC",
+    "email": "alex@client.example"
+  },
+  "title": "Add a blog with CMS",
+  "summary": "Blog index, article template and CMS editor training.",
+  "currency": "USD",
+  "line_items": [
+    {
+      "kind": "add",
+      "description": "Blog templates & CMS setup",
+      "quantity": 12,
+      "unit_amount_minor": 9000
+    },
+    {
+      "kind": "add",
+      "description": "Editor training session",
+      "quantity": 1,
+      "unit_amount_minor": 30000
+    }
+  ],
+  "previous_total_minor": 1000000,
+  "previous_due_date": "2027-02-01",
+  "delta_days": 5,
+  "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+  "issued_at": "2026-12-14T09:00:00Z",
+  "expires_at": "2027-06-30T23:59:59Z"
+}

@@ -1,0 +1,57 @@
+{
+  "crp": "1.0",
+  "type": "crp.change_order.v1",
+  "id": "ad051b51-0c23-8813-97fb-cfbc2b47a26c",
+  "number": "CO-0001",
+  "sequence": 1,
+  "engagement": {
+    "id": "7ebfc240-1f64-81cb-8989-62385818404c",
+    "title": "Atlas Coffee Co. — Shopify Plus rebuild",
+    "baseline_reference": "SOW-2026-014",
+    "baseline_sha256": null,
+    "baseline_total_minor": 1200000
+  },
+  "parent_sha256": null,
+  "originator": {
+    "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio",
+    "key_id": "ed25519:4a51420ef3b493a3",
+    "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+  },
+  "counterparty": {
+    "name": "Maya Chen",
+    "organization": "Atlas Coffee Co.",
+    "email": "maya.chen@atlascoffee.example"
+  },
+  "title": "Analytics dashboard",
+  "summary": "Add a custom analytics dashboard combining GA4 and Shopify order events, requested in the 3 Dec workshop.",
+  "currency": "USD",
+  "line_items": [
+    {
+      "id": "6804159c-9f27-8441-b682-5d9b35a8e10f",
+      "kind": "add",
+      "description": "Analytics dashboard — design & build",
+      "quantity": 16,
+      "unit_amount_minor": 5000,
+      "amount_minor": 80000
+    }
+  ],
+  "pricing": {
+    "previous_total_minor": 1200000,
+    "delta_minor": 80000,
+    "new_total_minor": 1280000
+  },
+  "timeline": {
+    "previous_due_date": "2027-01-22",
+    "delta_days": 3,
+    "new_due_date": "2027-01-25"
+  },
+  "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+  "issued_at": "2026-12-03T10:15:00Z",
+  "expires_at": "2027-06-30T23:59:59Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "mbyFtk7WOsyNpoZ8sPQsrCDP2UXHY7QNywMhj5rZXjAi34PDVziV0-dKn9AX6JhlL_Qg8AJxv_isBf-QNFDmAg"
+  }
+}

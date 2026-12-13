@@ -1,0 +1,14 @@
+{
+  "type": "crp.keys.v1",
+  "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+  "name": "Northbeam Studio",
+  "keys": [
+    {
+      "key_id": "ed25519:4a51420ef3b493a3",
+      "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI",
+      "status": "active",
+      "created_at": "2026-11-02T09:00:00Z",
+      "algorithm": "Ed25519"
+    }
+  ]
+}

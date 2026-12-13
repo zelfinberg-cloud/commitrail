@@ -1,0 +1,95 @@
+{
+  "crp": "1.0",
+  "type": "crp.receipt.v1",
+  "id": "c9e6fa0e-379d-8889-8998-92d0f20f48a6",
+  "number": "CR-000183",
+  "change_order": {
+    "crp": "1.0",
+    "type": "crp.change_order.v1",
+    "id": "f6d8d027-e0d9-8233-9244-16f6c2a48a0f",
+    "number": "CO-0006",
+    "sequence": 1,
+    "engagement": {
+      "id": "65d460aa-ed58-8b43-ac2a-cb438c0248f4",
+      "title": "Koala Health — patient app MVP",
+      "baseline_reference": "MSA-77 / SOW-3",
+      "baseline_sha256": null,
+      "baseline_total_minor": 6400000
+    },
+    "parent_sha256": null,
+    "originator": {
+      "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+      "name": "Northbeam Studio",
+      "key_id": "ed25519:4a51420ef3b493a3",
+      "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+    },
+    "counterparty": {
+      "name": "Sophie Nguyen",
+      "organization": "Koala Health Pty Ltd",
+      "email": "sophie.nguyen@koalahealth.example"
+    },
+    "title": "Drop tablet-specific layouts",
+    "summary": "Client chose to ship phone layouts only for the MVP; tablet layouts move to phase two.",
+    "currency": "AUD",
+    "line_items": [
+      {
+        "id": "98dbaf6d-dc5a-8296-a7e7-f407f122edf8",
+        "kind": "remove",
+        "description": "Android & iPad tablet layouts",
+        "quantity": 1,
+        "unit_amount_minor": 320000,
+        "amount_minor": -320000
+      }
+    ],
+    "pricing": {
+      "previous_total_minor": 6400000,
+      "delta_minor": -320000,
+      "new_total_minor": 6080000
+    },
+    "timeline": {
+      "previous_due_date": "2027-03-30",
+      "delta_days": -4,
+      "new_due_date": "2027-03-26"
+    },
+    "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+    "issued_at": "2026-11-27T02:00:00Z",
+    "expires_at": "2027-06-30T23:59:59Z",
+    "signature": {
+      "algorithm": "Ed25519",
+      "encoding": "base64url",
+      "value": "QvQxdDlArj5CpgJrDONiec3vg6zKc4On1Gsj9FSHPpT0xzypZLQMX4Isc_jFdWyhcxQTQEClA8FxuI8qdGs3Cg"
+    }
+  },
+  "change_order_sha256": "bb1cdf8b0e230fe2766671da6800b39dd0829f542dc7dab53ab703616db5be89",
+  "decision": {
+    "outcome": "approved",
+    "decided_at": "2026-11-27T05:12:47Z",
+    "method": "share_link",
+    "signer": {
+      "name": "Sophie Nguyen",
+      "email": "sophie.nguyen@koalahealth.example",
+      "title": null
+    },
+    "typed_name": "Sophie Nguyen",
+    "consent": {
+      "text": "I, Sophie Nguyen, approve change order CO-0006 (\"Drop tablet-specific layouts\") from Northbeam Studio for the engagement \"Koala Health — patient app MVP\". This changes the price by -A$3,200.00 to a new total of A$60,800.00 and the schedule by -4 days. I am authorised to approve this change, and I agree that this decision is recorded as a signed CommitRail receipt.",
+      "sha256": "1330f5b0b61a7f76fc1de77d657cc7124c1ab4c83d2cc4abda2362cda43f4a70"
+    },
+    "reason": null
+  },
+  "evidence": {
+    "link_id": "a08e4b55-0dc1-840a-99b5-deb21df3fdf6",
+    "user_agent_sha256": "1aaee33e595625ed9f3e13385d9782d824f53b4f1aa9a287b0d309f29a9f84e6"
+  },
+  "witness": {
+    "name": "CommitRail Demo Witness",
+    "key_id": "ed25519:2615ad410a28a657",
+    "public_key": "UExGO0pv-BIye3fUyPbglVq5RBdxiGtIAdl0N-dWu7w"
+  },
+  "issued_at": "2026-11-27T05:12:47Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "EzG4pub1ehD4ZZlxUCtWtSA8-4KyQCHzCMP07V_trRRp9baqossETQciFSydj96ichIy3_TlzjBDWvnkkhBTDA"
+  }
+}

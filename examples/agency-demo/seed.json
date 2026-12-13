@@ -1,0 +1,117 @@
+{
+  "generated_by": "examples/agency-demo/generate.mjs",
+  "organization": {
+    "id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio",
+    "slug": "northbeam",
+    "location": "London, UK",
+    "email": "studio@northbeam.example"
+  },
+  "witness": {
+    "id": "486a8ae7-f90f-88fe-aedd-a442f9bd8a2c",
+    "name": "CommitRail Demo Witness"
+  },
+  "key_created_at": "2026-11-02T09:00:00Z",
+  "engagements": [
+    {
+      "key": "atlas",
+      "id": "7ebfc240-1f64-81cb-8989-62385818404c",
+      "title": "Atlas Coffee Co. — Shopify Plus rebuild",
+      "baseline_reference": "SOW-2026-014",
+      "baseline_total_minor": 1200000,
+      "currency": "USD",
+      "due_date": "2027-01-22",
+      "client": {
+        "name": "Maya Chen",
+        "organization": "Atlas Coffee Co.",
+        "email": "maya.chen@atlascoffee.example"
+      }
+    },
+    {
+      "key": "harbor",
+      "id": "a639a88b-9faf-879b-b53c-1ff769e45994",
+      "title": "Harbor & Pine — brand system refresh",
+      "baseline_reference": "PROP-0931",
+      "baseline_total_minor": 1850000,
+      "currency": "GBP",
+      "due_date": "2027-02-12",
+      "client": {
+        "name": "Oliver Hughes",
+        "organization": "Harbor & Pine Ltd",
+        "email": "oliver@harborandpine.example"
+      }
+    },
+    {
+      "key": "koala",
+      "id": "65d460aa-ed58-8b43-ac2a-cb438c0248f4",
+      "title": "Koala Health — patient app MVP",
+      "baseline_reference": "MSA-77 / SOW-3",
+      "baseline_total_minor": 6400000,
+      "currency": "AUD",
+      "due_date": "2027-03-30",
+      "client": {
+        "name": "Sophie Nguyen",
+        "organization": "Koala Health Pty Ltd",
+        "email": "sophie.nguyen@koalahealth.example"
+      }
+    }
+  ],
+  "change_orders": [
+    {
+      "engagement": "atlas",
+      "number": "CO-0001",
+      "status": "approved",
+      "file": "change-orders/CO-0001.crp.json",
+      "share_token": null,
+      "receipt": "receipts/CR-000184.crp.json"
+    },
+    {
+      "engagement": "atlas",
+      "number": "CO-0002",
+      "status": "declined",
+      "file": "change-orders/CO-0002.crp.json",
+      "share_token": null,
+      "receipt": "receipts/CR-000185.crp.json"
+    },
+    {
+      "engagement": "atlas",
+      "number": "CO-0003",
+      "status": "pending",
+      "file": "change-orders/CO-0003.crp.json",
+      "share_token": "demo_crp1_atlas_co0003_Vx7Qm2kR9tLw4Zp8",
+      "receipt": null
+    },
+    {
+      "engagement": "harbor",
+      "number": "CO-0004",
+      "status": "approved",
+      "file": "change-orders/CO-0004.crp.json",
+      "share_token": null,
+      "receipt": "receipts/CR-000186.crp.json"
+    },
+    {
+      "engagement": "harbor",
+      "number": "CO-0005",
+      "status": "pending",
+      "file": "change-orders/CO-0005.crp.json",
+      "share_token": "demo_crp1_harbor_co0005_Nf3Hc8sJ1pXe6Wq2",
+      "receipt": null
+    },
+    {
+      "engagement": "koala",
+      "number": "CO-0006",
+      "status": "approved",
+      "file": "change-orders/CO-0006.crp.json",
+      "share_token": null,
+      "receipt": "receipts/CR-000183.crp.json"
+    },
+    {
+      "engagement": "koala",
+      "number": "CO-0007",
+      "status": "pending",
+      "file": "change-orders/CO-0007.crp.json",
+      "share_token": "demo_crp1_koala_co0007_Ty5Lg9dB4mRu2Kc7",
+      "receipt": null
+    }
+  ]
+}

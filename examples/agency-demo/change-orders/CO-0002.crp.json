@@ -1,0 +1,65 @@
+{
+  "crp": "1.0",
+  "type": "crp.change_order.v1",
+  "id": "a094df35-0c33-85dd-9044-dc8504e8b571",
+  "number": "CO-0002",
+  "sequence": 2,
+  "engagement": {
+    "id": "7ebfc240-1f64-81cb-8989-62385818404c",
+    "title": "Atlas Coffee Co. — Shopify Plus rebuild",
+    "baseline_reference": "SOW-2026-014",
+    "baseline_sha256": null,
+    "baseline_total_minor": 1200000
+  },
+  "parent_sha256": "f9ed5b398f17eb4e2b5094a54068ac8c38224472f55582f8caa3fb34498419a8",
+  "originator": {
+    "org_id": "c6803559-6da5-8133-a6cb-76f3166097e6",
+    "name": "Northbeam Studio",
+    "key_id": "ed25519:4a51420ef3b493a3",
+    "public_key": "MCkdrSYHpmRBLRza66Q8dIEK9w3qtGdZgBDcVE2UKdI"
+  },
+  "counterparty": {
+    "name": "Maya Chen",
+    "organization": "Atlas Coffee Co.",
+    "email": "maya.chen@atlascoffee.example"
+  },
+  "title": "Loyalty programme integration",
+  "summary": "Integrate a points-based loyalty programme with customer accounts and checkout.",
+  "currency": "USD",
+  "line_items": [
+    {
+      "id": "e107544f-b76a-8c20-b192-d8d5deb24884",
+      "kind": "add",
+      "description": "Loyalty platform integration",
+      "quantity": 24,
+      "unit_amount_minor": 7500,
+      "amount_minor": 180000
+    },
+    {
+      "id": "700eaab6-10ca-8a07-981b-33e7fc6736ce",
+      "kind": "add",
+      "description": "Account area: points & rewards UI",
+      "quantity": 8,
+      "unit_amount_minor": 7500,
+      "amount_minor": 60000
+    }
+  ],
+  "pricing": {
+    "previous_total_minor": 1280000,
+    "delta_minor": 240000,
+    "new_total_minor": 1520000
+  },
+  "timeline": {
+    "previous_due_date": "2027-01-25",
+    "delta_days": 6,
+    "new_due_date": "2027-01-31"
+  },
+  "terms": "Billed with the next milestone invoice. All other terms of the baseline agreement are unchanged.",
+  "issued_at": "2026-12-06T09:00:00Z",
+  "expires_at": "2027-06-30T23:59:59Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "encoding": "base64url",
+    "value": "09Ajgrm3Dk9z7fwWkIvWVdlEwaeYOzbLOUI5esymz0aw_ci9kYhl3llgTDMcfV7jOCpxFmF5QDR9tAk5EQxUCw"
+  }
+}
